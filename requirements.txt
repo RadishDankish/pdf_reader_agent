@@ -1,0 +1,9 @@
+openai>=1.40,<2
+chromadb>=0.5.5
+rich>=13.7
+prompt-toolkit>=3.0.43
+python-dotenv>=1.0
+pymupdf>=1.23.0
+streamlit>=1.30.0
+# Optional: Docling for superior PDF parsing (tables, layouts, OCR)
+# docling>=2.0.0
